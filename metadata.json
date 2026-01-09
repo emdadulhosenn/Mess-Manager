@@ -1,0 +1,5 @@
+{
+  "name": "Mess Manager",
+  "description": "A comprehensive mess account management tool for tracking meals, bazar costs, and shared expenses with real-time calculations and monthly reporting.",
+  "requestFramePermissions": []
+}
